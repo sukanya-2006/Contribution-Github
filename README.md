@@ -1,2 +1,3 @@
 # Contribution-Github
-Author: Sukanya Bhowmick
+Author: Sukanya Bhowmick (Contributor)
+
